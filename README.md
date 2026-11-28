@@ -25,5 +25,6 @@ Java 17, Maven, TestNG, AssertJ. Standalone build, every dependency comes from M
 | `module-3` | Five small classes with different quality profiles. Measure coverage, complexity and mutation score, then improve the tests. |
 | `module-4` | "Wiki Pulse", a live dashboard of Wikipedia edits: a product brief and a recorded sample of the feed. |
 | `module-5` | Write a skill that runs coverage, mutation testing and CRAP on a section of code and summarises the quality. |
+| `module-6` | A small train ticket booking service with HTTP endpoints, backed by CSV files. |
 
 Run the demo: `./mvnw -q -pl module-1 compile exec:java -Dexec.mainClass=com.example.workshop.module1.Main`

@@ -13,6 +13,7 @@
         <module>module-1</module>
         <module>module-3</module>
         <module>module-4</module>
+        <module>module-6</module>
     </modules>
 
     <!-- Standalone on purpose: no company parent pom, everything resolves from Maven Central. -->
